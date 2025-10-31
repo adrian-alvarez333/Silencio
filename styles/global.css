@@ -1,0 +1,167 @@
+body {
+  background-color: #050510;
+  background-image:
+    linear-gradient(to bottom, rgba(255, 0, 0, 0.08) 0%, rgba(255, 0, 0, 0.3) 100%),
+    radial-gradient(at 50% 0%, rgba(255, 0, 0, 0.15), transparent 70%);
+  background-blend-mode: screen;
+  min-height: 100vh;
+}
+
+.menu{
+    font-size: 20px;
+    text-align: center;
+    padding: 26px;
+}
+a{
+    margin-left: 40px;
+    text-decoration: none;
+    color: white;
+}
+.pres {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    width: 100%;
+    max-width: 1920px;
+    margin-left: auto;
+    margin-right: auto;
+ }
+ .pres img{
+    width: 100%;
+    border-radius: 10px;
+    height: auto;
+ }
+.pres::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(255,255,255,0));
+    pointer-events: none;
+    z-index: 1; 
+  }
+@import url('https://fonts.googleapis.com/css2?family=Another+Danger&display=swap');
+.pres .textpres{
+    font-family: 'Another Danger', sans-serif;
+    color: #fff;
+    text-shadow: 0 0 15px rgba(255, 10, 10, 0.5);
+    position: absolute;
+    top: 35%;
+    left: 1%;
+    font-size: 70px;
+    font-weight: bold;
+    text-align: center;
+    z-index: 2;
+}
+.pres .text2{
+    font-family: 'Another Danger', sans-serif;
+    color: #fff;
+    text-shadow: 0 0 15px rgba(255, 10, 10, 0.5);
+    position: center;
+    top: 120%;
+    left: 7%;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    z-index: 3;
+}
+.buscador{
+    position: absolute;
+    top: 100%;
+    left: 35%;
+    z-index: 4;
+    align-items: center;
+    padding: 8px 12px;
+    width: 600px;
+    display: flex;
+    background-color: #5b0505; 
+    border-radius: 10px;
+    margin: 20px auto;  
+}
+.buscador input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: #9e2121;
+  font-size: 15px;
+  outline: none;
+}
+.buscador button {
+  background-color: #000000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: default;
+  font-weight: bold;
+}
+.padre {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.padre h2 {
+  font-size: 56px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.padre .descripcion {
+  color: #9aa3b2;
+  font-size: 30px;
+  max-width: 900px;
+  margin: 0 auto 40px;
+  line-height: 1.5;
+}
+
+.padre .hijos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 320px;
+}
+
+.padre .hijo {
+  background-color: #490303;
+  border-radius: 10px;
+  padding: 80px 150px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4); 
+}
+
+.padre .hijo:hover {
+  transform: translateY(-5px);
+  background-color: #000000;
+}
+
+.padre .hijo h3 {
+  font-size: 36px;
+  margin: 10px 0;
+  color: white;
+}
+
+.padre .hijo p {
+  color: #a9b3c3;
+  font-size: 28px;
+  line-height: 1.4;
+}
+.pie{
+    text-align: center;
+    color: white;
+    
+}
+@import url('https://fonts.googleapis.com/css2?family=Another+Danger&display=swap');
+.nombrepag{
+    font-family: 'Another Danger', sans-serif;
+    color: #fff;
+    text-shadow: 0 0 15px rgba(255, 10, 10, 0.5);
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    z-index: 2;
+}

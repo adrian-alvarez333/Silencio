@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: #fff;
+    background: linear-gradient(to bottom, #2b0000, #500000);
+}
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 40px;
+    text-shadow: 2px 2px 8px #ffbaba;
+}
+
+nav {
+    text-align: center;
+    margin: 20px 0;
+}
+
+nav a {
+    color: #ffcccc;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+.catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+}
+
+.juego {
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+    transition: transform 0.3s;
+}
+
+.juego:hover {
+    transform: scale(1.05);
+}
+
+.juego img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.info {
+    padding: 15px;
+}
+
+.info h3 {
+    color: #ff9999;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.4);
+    font-size: 14px;
+}
